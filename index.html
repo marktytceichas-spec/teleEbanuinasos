@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Слот-Машина</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="slot-machine">
+            <div class="reel" id="reel-1"></div>
+            <div class="reel" id="reel-2"></div>
+            <div class="reel" id="reel-3"></div>
+        </div>
+        
+        <div id="info-panel">
+            <p>Баланс: <span id="balance-display">1000</span></p>
+            <p id="message">Сделайте ставку и начните игру!</p>
+            <p id="bonus-info" style="display:none;">БОНУС! Спинов: <span id="bonus-spins"></span> (x2)</p>
+            <input type="number" id="bet-input" value="10" min="1">
+            <button id="spin-button">Крутить</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</body>
+</html>
