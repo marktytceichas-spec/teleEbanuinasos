@@ -1,5 +1,5 @@
 // --- КОНФИГУРАЦИЯ ---
-const API_BASE_URL = 'https://api.mydomain.com'; // !!! ЗАМЕНИТЕ НА ВАШ АДРЕС БЭКЕНДА !!!
+const API_BASE_URL = 'https://marktytceichas-spec.github.io/teleEbanuinasos/'; // !!! ЗАМЕНИТЕ НА ВАШ АДРЕС БЭКЕНДА !!!
 
 // Получение ID пользователя Telegram
 const userId = Telegram.WebApp.initDataUnsafe.user 
